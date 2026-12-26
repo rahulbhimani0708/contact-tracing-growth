@@ -13,9 +13,9 @@ Root-mean-square error per day, against measured growth of linked cases over the
 | Test | New estimator | Steady-growth estimator | Guess no growth | 95% intervals held | Met both rules |
 |---|---|---|---|---|---|
 | Simulated outbreaks, not used for tuning | 0.040 | 0.077 | 0.090 | 96% | yes |
-| India without Karnataka, 2020 (only fresh real test) | 0.160 | 0.227 | 0.093 | 97% | no |
+| India without Karnataka, 2020 (only fresh real test) | 0.160 | 0.227 | 0.092 | 97% | no |
 | Karnataka, 2020 | 0.072 | 0.093 | 0.071 | 99% | no |
-| Hong Kong, first wave, 2020 | 0.102 | 0.122 | 0.129 | 98% | yes |
+| Hong Kong, first wave, 2020 | 0.101 | 0.122 | 0.129 | 98% | yes |
 
 The two rules were fixed before the test: a smaller error than both other columns, and 95% intervals that hold the measured value on at least 85% of days. Why the estimator failed on the India list is not known.
 
